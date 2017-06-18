@@ -1,18 +1,18 @@
 Welcome to the R wiki!
 
 R
-*library(vegan)
-*library(RColorBrewer)
-*library(gplots)
-*#biocLite("Heatplus")
-*library(Heatplus)
-*library(vegan)
-*library(RColorBrewer)
-*library(phyloseq)
-*library(ape)
-*#libraries to calculate UniFrac
-*library("doParallel")
-*library("foreach")
++library(vegan)
++library(RColorBrewer)
++library(gplots)
++#biocLite("Heatplus")
++library(Heatplus)
++library(vegan)
++library(RColorBrewer)
++library(phyloseq)
++library(ape)
++#libraries to calculate UniFrac
++library("doParallel")
++library("foreach")
 
 # prepare data to rarefy the distribution of Otus in the samples
 thomas_selected = read.table(file="selected.counts", sep="\t", header=T, row.names=1)
